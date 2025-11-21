@@ -1,0 +1,246 @@
+
+      body  {
+        background-color: beige;
+      }
+
+
+      header  {
+       background-color: beige;
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+      }
+
+
+      nav  {
+        background-color: beige;
+        position:sticky ;
+        top:0;
+        z-index: 2;
+        display: flex;
+        justify-content: center;
+      }
+
+
+      #intro  {
+        background-color: beige;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+      }
+
+
+      .main-section-content h2  {
+        background-color: rgb(122, 180, 121);
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 5px;
+        font-size: 24px;
+        text-align: center;
+        margin-bottom: 50px;
+      }
+
+
+      #bestsellers,
+      footer  {
+       background-color: rgb(103, 203, 117);
+      }
+
+
+      header,
+      nav,
+      #intro,
+      #main-section,
+      footer  {
+        border: 1px solid rgb(59, 190, 77);
+      }
+
+
+
+      header,
+      nav,
+      #main-section  {
+        border-radius: 10px;
+      }
+
+
+      header h1  {
+        color: rgb(65, 165, 69);
+        font-size: 50px;
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 30px;
+      }
+
+
+      h2,
+      p  {
+        color: rgb(43, 124, 3); 
+      }
+
+
+      table,
+      th,
+      td  {
+        border: 1px solid rgb(14, 69, 22);
+      }
+
+
+      tr:last-child  {
+        color: rgb(57, 136, 48);
+      }
+
+
+      span  {
+        color: rgb(49, 113, 53);
+      }
+
+
+      footer p:first-child span  {
+        color: rgb(44, 137, 23);
+      }
+
+
+      .teacher-info  {
+        border: 1px solid;
+        border-radius: 5px;
+        margin: 10px;
+        width: 400px;
+        box-shadow: 6px 0px 21px -3px #3333;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+
+      button  {
+        background-color: rgb(212, 94, 85);
+        color: rgb(0, 0, 0);
+        font-size: 20px;
+        font-weight: bold;
+        padding: 5px;
+        border-radius: 5px;
+        border: none;
+        position: fixed;
+        right: 50px;
+        bottom: 40px;
+      }
+
+      ul {
+        list-style-type: none;
+      }
+      li a {
+        text-decoration: none;
+        color: rgb(7, 7, 6);
+        font-size: 20px;
+        font-weight: 600;
+      }
+
+      li a:hover {
+        color: rgb(150, 221, 124);
+      }
+      p {
+        font-size: 10px;
+      } 
+
+      h3 { 
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        text-decoration: underline;
+     }
+
+     nav li{
+      margin: 10px;
+      padding: 5px;
+      border: 1px solid;
+      border-radius: 5px;
+     }
+
+     .teacher-info div:last-child {
+      margin-left: 50px;
+     }
+
+     .main-section-content {
+      padding: 20px;
+     }
+
+     table {
+      margin: auto;
+     }
+
+     th,
+     td {
+      padding: 20px;
+     }
+
+     footer {
+      padding: 20px;
+      display: flex;
+      justify-content: space-around;
+      align-items:center ;
+     }
+
+     #bestdellers h2 {
+      padding: 20px;
+     }
+
+     ol li {
+      margin-bottom: 20px;
+     }
+
+     #book-reviews p,
+     #book-reviews h3 {
+      position: relative;
+      left: 40%;
+      width: 400px;
+     }
+
+     #videos div {
+      display: flex;
+      justify-content: space-around;
+     }
+
+     #teachers {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+     }
+
+     nav ul {
+      display: flex;
+      justify-content: space-between;
+     }
+
+     header {
+      grid-area: header;
+     }
+
+     nav {
+      grid-area: nav;
+     }
+
+     #intro {
+      grid-area: intro;
+     }
+
+     #main-section {
+      grid-area: main-section;
+     }
+
+     #bestsllers {
+      grid-area: bestsellers;
+     }
+
+     footer {
+      grid-area: footer;
+     }
+
+     .grid-container {
+      display: grid;
+      grid-template-columns: auto auto auto auto auto;
+      grid-template-areas: 
+      "header header header header intro"
+      "nav nav nav nav intro"
+      "main-section main-section main-section main-section bestsellers"
+      "footer footer footer footer footer";
+      
+     }
+     
+
